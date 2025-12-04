@@ -1,0 +1,58 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# Outputs & Temporary files
+# -------------------------
+suspicious_clips/
+output/
+runs/
+recordings/
+*.avi
+*.mp4
+*.jpg
+*.png
+
+# Model weights
+*.pt
+*.onnx
+
+# -------------------------
+# Operating System Files
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# Build / Distribution
+# -------------------------
+dist/
+build/
+*.egg-info/
